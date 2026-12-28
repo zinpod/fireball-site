@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fireball: free, open-source PC launcher for the Xbox Series version of the game</title>
+  <meta name="description" content="Fireball is a free, open-source Windows launcher and runtime for playing the Xbox Series version of the game on PC with your own copy. NVIDIA RTX with DLSS, AMD Radeon with FSR, ray tracing and a low-end mode.">
+  <meta name="theme-color" content="#150a35">
+  <link rel="canonical" href="https://zinpod.github.io/fireball-site/">
+  <link rel="icon" href="img/logo-small.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Fireball: free, open-source PC launcher">
+  <meta property="og:description" content="Play the Xbox Series version of the game on your Windows PC with your own copy. DLSS, FSR, ray tracing and a low-end mode.">
+  <meta property="og:url" content="https://zinpod.github.io/fireball-site/">
+  <meta property="og:image" content="https://zinpod.github.io/fireball-site/img/social-preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <script>document.documentElement.classList.add('js')</script>
+  <link rel="stylesheet" href="css/site.css">
+  <script src="js/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="img/logo-small.svg" alt="" width="34" height="34">Fireball</a>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <a href="#download">Download</a>
+      <a href="#screenshots">Screenshots</a>
+      <a href="#settings">Settings guide</a>
+      <a href="#faq">FAQ</a>
+      <a href="https://discord.gg/KvUDjP8DKW">Discord</a>
+      <a href="https://github.com/zinpod/Fireball-2.0">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="hero">
+    <picture class="scene"><source media="(max-width: 600px)" srcset="img/scenery-tall.svg" width="900" height="1600"><img src="img/scenery-wide.svg" alt="" width="1920" height="1080"></picture>
+    <div class="wrap">
+      <h1>Play it on your PC.</h1>
+      <p class="lead">Fireball is a free, open-source Windows launcher and runtime for the Xbox Series version of the game, using your own copy. It has DLSS, FSR and XeSS, ray tracing, and a low-end mode for older cards.</p>
+      <div class="buttons">
+        <a class="button primary" href="https://github.com/zinpod/Fireball-2.0/releases/latest/download/Fireball-Setup.exe">Download for Windows</a>
+        <a class="button outline" href="https://discord.gg/KvUDjP8DKW">Join the Discord</a>
+      </div>
+      <p class="small">Free. No account. Windows 10/11 64-bit. <a href="https://github.com/zinpod/Fireball-2.0/releases/latest">Portable zip, checksums and release notes</a>.</p>
+    </div>
+  </div>
+
+  <section class="launcher" aria-label="The launcher">
+    <img src="img/launcher.webp" alt="The Fireball 0.9.5 launcher, with Play and the graphics settings on one page" width="1600" height="965">
+  </section>
+
+  <section aria-labelledby="features-title">
+    <div class="wrap">
+      <h2 id="features-title">What you get</h2>
+      <p class="sub">One launcher that sets up, checks and runs everything.</p>
+      <div class="features">
+        <div><h3>NVIDIA RTX</h3><p>DLSS upscaling, Ray Reconstruction, NVIDIA Reflex and hardware ray tracing on RTX 20 series and newer.</p></div>
+        <div><h3>AMD Radeon</h3><p>FSR upscaling and hardware ray tracing on Radeon RX 6000 and newer. Support is still experimental.</p></div>
+        <div><h3>Low-end mode</h3><p>For GTX 16 series, RX 5000 and older cards. Turns ray tracing off and lowers detail distance when frames drop.</p></div>
+        <div><h3>PC recommendations</h3><p>Checks your PC for common causes of crashes and low frame rates, and applies the recommended fixes together.</p></div>
+        <div><h3>One-click updates</h3><p>The launcher tells you when a new build is out and installs it. You can go back to an older version too.</p></div>
+        <div><h3>Open source</h3><p>GPL-3.0, with the source on GitHub. No game files, game code or assets are included.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="download" aria-labelledby="download-title">
+    <div class="wrap">
+      <h2 id="download-title">Download and install</h2>
+      <p class="sub">The first start also prepares shaders once, which takes a while.</p>
+      <div class="install">
+        <div>
+          <h3>You need</h3>
+          <ul>
+            <li>Windows 10 or 11, 64-bit</li>
+            <li>A CPU with AVX2 (most Intel from 2013 on, any AMD Ryzen)</li>
+            <li>A DirectX 12 graphics card, 8 GB of video memory or more recommended</li>
+            <li>16 GB of RAM recommended</li>
+            <li>Several GB of free disk space for the shader cache</li>
+            <li>Your own copy of the Xbox Series version of the game</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Steps</h3>
+          <ol>
+            <li><a href="https://github.com/zinpod/Fireball-2.0/releases/latest/download/Fireball-Setup.exe">Download Fireball-Setup.exe</a> (no admin rights needed), or the <a href="https://github.com/zinpod/Fireball-2.0/releases/latest/download/Fireball-win64.zip">portable zip</a>. Extract the zip to a folder of its own, outside the game folder.</li>
+            <li>Start Fireball and choose your game folder.</li>
+            <li>Install the recommended runtimes when Fireball offers them.</li>
+            <li>Prepare the shaders and let it finish. If it stops, start it again: finished shaders are kept.</li>
+            <li>Press <b>Play</b>.</li>
+          </ol>
+        </div>
+      </div>
+      <p class="small">Optional: check the download against <code>SHA256SUMS.txt</code> from the release page with <code>Get-FileHash -Algorithm SHA256 .\Fireball-Setup.exe</code>. If Windows says the WebView2 Runtime is missing, install the Evergreen WebView2 Runtime from Microsoft.</p>
+    </div>
+  </section>
+
+  <section id="screenshots" aria-labelledby="screenshots-title">
+    <div class="wrap">
+      <h2 id="screenshots-title">Screenshots</h2>
+      <p class="sub">Fireball 0.9.5's own menus. The numbers in them are examples, not measured results.</p>
+      <div class="shots">
+        <figure><img src="img/f10.webp" alt="The F10 settings menu, open on its Graphics tab" loading="lazy" width="1500" height="892"><figcaption><b>F10</b> changes graphics, controls and key bindings while you play.</figcaption></figure>
+        <figure><img src="img/f9.webp" alt="The F9 performance card with frame rate, graphics card and processor load, and video memory" loading="lazy" width="576" height="706"><figcaption><b>F9</b> shows how your PC is coping.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="settings" aria-labelledby="settings-title">
+    <div class="wrap">
+      <h2 id="settings-title">Best settings for your graphics card</h2>
+      <p class="sub">Starting points. Press <b>F10</b> in game for settings and <b>F9</b> for the performance card (frame rate and video memory).</p>
+      <div>
+        <div class="tabs" role="tablist" aria-label="Graphics card" hidden>
+          <button type="button" role="tab" id="tab-nvidia" aria-controls="nvidia">NVIDIA RTX</button>
+          <button type="button" role="tab" id="tab-amd" aria-controls="amd">AMD Radeon</button>
+          <button type="button" role="tab" id="tab-low" aria-controls="low">Low-end cards</button>
+        </div>
+
+        <div class="panel" id="nvidia">
+          <h3>NVIDIA RTX</h3>
+          <table>
+            <thead><tr><th scope="col">Setting</th><th scope="col">Use</th><th scope="col">Why</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Upscaler</th><td>DLSS, Balanced or Quality</td><td>Balanced is faster, Quality is sharper.</td></tr>
+              <tr><th scope="row">Frame generation</th><td>Off to start</td><td>Try 2× only if you already get 40 fps or more without it.</td></tr>
+              <tr><th scope="row">Reflex</th><td>On</td><td>Lowers input lag.</td></tr>
+              <tr><th scope="row">Textures</th><td>Medium on 8 GB cards</td><td>Video memory is tight on 8 GB.</td></tr>
+              <tr><th scope="row">Reflex Frame Warp</th><td>Off if you see trails</td><td>It is experimental. Turn it off first if moving objects smear.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="panel" id="amd">
+          <h3>AMD Radeon</h3>
+          <table>
+            <thead><tr><th scope="col">Setting</th><th scope="col">Use</th><th scope="col">Why</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Upscaler</th><td>FSR Balanced</td><td>A good middle between speed and sharpness.</td></tr>
+              <tr><th scope="row">Frame generation</th><td>Off to start</td><td>Try FSR 2× from 40 fps up, if F9 shows video memory to spare.</td></tr>
+              <tr><th scope="row">Ray tracing</th><td>Low, or off</td><td>Off saves about 0.5 GB of video memory.</td></tr>
+              <tr><th scope="row">Mirror quality</th><td>Low or medium</td><td>Saves video memory.</td></tr>
+              <tr><th scope="row">Textures</th><td>Medium</td><td>Video memory is tight on 8 GB.</td></tr>
+            </tbody>
+          </table>
+          <p class="note">These settings suit an 8 GB card like the RX 7600. For RX 5000 and older, use the low-end settings.</p>
+        </div>
+
+        <div class="panel" id="low">
+          <h3>Low-end cards</h3>
+          <table>
+            <thead><tr><th scope="col">Setting</th><th scope="col">Use</th><th scope="col">Why</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Low-end mode</th><td>Auto, or On</td><td>In Settings, Display. Made for cards without RTX.</td></tr>
+              <tr><th scope="row">Upscaler</th><td>FSR Performance</td><td>Renders at a lower resolution and scales up.</td></tr>
+              <tr><th scope="row">Textures</th><td>Low</td><td>Uses the least video memory.</td></tr>
+              <tr><th scope="row">Frame generation</th><td>Off</td><td>It works best from 40 fps up, and it needs video memory.</td></tr>
+            </tbody>
+          </table>
+          <p class="note">These settings suit a GTX 1660-class card. If the game feels slower after a big graphics change, restart it.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <h2 id="faq-title">FAQ</h2>
+      <details open><summary>What are the known problems in 0.9.5?</summary><p>The game can crash while Fireball's own frame generation is on, and we haven't found the cause yet. It can also cause a black flicker. If either happens, turn frame generation <b>Off</b>, because <b>Auto</b> can pick Fireball's own too. Red flashes on walls have been seen on a GTX 1660 Super in Low-end mode.</p></details>
+      <details><summary>Is Fireball free?</summary><p>Yes. It is free and open source under GPL-3.0. There is nothing to buy and no account.</p></details>
+      <details><summary>Does Fireball include the game?</summary><p>No. Fireball includes no game files, game code, assets or saves. You need your own copy of the Xbox Series version of the game.</p></details>
+      <details><summary>Is it finished?</summary><p>Not yet. Fireball is still being tested, so expect rough edges and please report what you see.</p></details>
+      <details><summary>Is it safe? Windows SmartScreen warned me.</summary><p>The code is public on GitHub, and every release lists SHA-256 checksums so you can check your download. Windows often warns about new, unsigned apps. If the checksum matches, choose "More info", then "Run anyway". Only download Fireball from its GitHub releases page.</p></details>
+      <details><summary>The first start is taking a long time.</summary><p>Fireball prepares shaders once after an install, and again after some updates. Keep your shader cache between updates so later starts are faster.</p></details>
+      <details><summary>Which cards does it work on?</summary><p>NVIDIA RTX 20 series and newer. AMD Radeon RX 6000 and newer is experimental, and so is Low-end mode for GTX 16 series, RX 5000 and older cards. It has been tested on an RTX 3060 12 GB, an RX 7600 8 GB and a GTX 1660 Super. Intel Arc is untested.</p></details>
+      <details><summary>It crashed. How do I report it?</summary><p>Close the game and click <b>Save report</b> in the launcher. Post the zip on Discord or open a <a href="https://github.com/zinpod/Fireball-2.0/issues">GitHub issue</a>. Say what happened and how to make it happen again, and add your CPU, graphics card, video memory, RAM, and Windows and driver versions. Never attach game files or saves.</p></details>
+      <details><summary>How do I update or go back to an older version?</summary><p>The launcher offers new builds and installs them in one click. To go back, choose <b>Other versions</b> in Settings.</p></details>
+    </div>
+  </section>
+
+  <section class="center" aria-labelledby="community-title">
+    <div class="wrap">
+      <h2 id="community-title">Join the community</h2>
+      <p class="sub">Get help with settings, report bugs and hear about new builds.</p>
+      <div class="buttons">
+        <a class="button primary" href="https://discord.gg/KvUDjP8DKW">Join the Discord</a>
+        <a class="button outline" href="https://github.com/zinpod/Fireball-2.0">Star on GitHub</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<img class="coast" src="img/divider.svg" alt="" loading="lazy" width="1280" height="150">
+<footer class="site-footer">
+  <p>Fireball is free software under the <a href="https://github.com/zinpod/Fireball-2.0/blob/main/LICENSE">GPL-3.0-or-later</a>. See the <a href="https://github.com/zinpod/Fireball-2.0/blob/main/LICENSE-NOTICES.md">license notices and credits</a>. The license covers the code, not the Fireball name and logo.</p>
+  <p>Fireball is an independent project, not affiliated with or endorsed by the game's publisher or by Microsoft. It contains no game content. The artwork on this page was made for Fireball, and none of it comes from the game. All trademarks belong to their owners.</p>
+</footer>
+</body>
+</html>

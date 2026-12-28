@@ -1,0 +1,153 @@
+@font-face { font-family: "Barlow Condensed"; font-weight: 700; font-display: swap; src: url(../fonts/barlow-condensed-latin-700-normal.woff2) format("woff2"); }
+@font-face { font-family: "Barlow Condensed"; font-weight: 800; font-display: swap; src: url(../fonts/barlow-condensed-latin-800-normal.woff2) format("woff2"); }
+@font-face { font-family: Inter; font-weight: 100 900; font-display: swap; src: url(../fonts/inter-latin-wght-normal.woff2) format("woff2"); }
+
+:root {
+  color-scheme: dark;
+  --bg: #130830;
+  --sky: #150a35;
+  --panel: #1b0d36;
+  --raised: #2b1650;
+  --line: #3b1f66;
+  --text: #fff;
+  --soft: #d8cbe8;
+  --pink: #ff2e88;
+  --aqua: #2ee6e0;
+  --gold: #ffc23c;
+  --ink: #1a0736;
+  --sunset: linear-gradient(90deg, #ff7a9a, #ff8f52, #ffc23c);
+  --width: 1160px;
+  --display: "Barlow Condensed", "Arial Narrow", Impact, sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; min-width: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 84px; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 Inter, "Segoe UI", system-ui, -apple-system, Arial, sans-serif; overflow-x: clip; }
+img { display: block; max-width: 100%; height: auto; }
+a { color: var(--aqua); text-underline-offset: 3px; }
+:focus-visible { outline: 3px solid var(--aqua); outline-offset: 3px; }
+h1, h2, h3 { font-family: var(--display); font-weight: 700; line-height: 1.05; text-wrap: balance; }
+h2 { font-size: clamp(38px, 5vw, 56px); margin: 0 0 10px; }
+h3 { font-size: 26px; margin: 0 0 8px; color: var(--gold); }
+code { background: var(--raised); padding: 2px 6px; border-radius: 5px; font-size: 15px; overflow-wrap: anywhere; }
+
+.wrap { max-width: var(--width); margin-inline: auto; }
+.skip { position: absolute; left: 12px; top: -60px; z-index: 10; background: var(--gold); color: var(--ink); padding: 10px 16px; border-radius: 8px; }
+.skip:focus { top: 12px; }
+
+/* Header */
+.site-header { position: sticky; top: 0; z-index: 5; background: #150a35e8; backdrop-filter: blur(8px); }
+.site-header .wrap { display: flex; align-items: center; flex-wrap: wrap; gap: 0 22px; padding: 10px 20px; }
+.brand { display: flex; align-items: center; gap: 10px; font: 800 28px/1 var(--display); color: var(--text); text-decoration: none; }
+.site-nav { margin-left: auto; display: flex; gap: 22px; }
+.site-nav a { color: var(--soft); text-decoration: none; font-size: 15px; padding: 8px 0; }
+.site-nav a:hover { color: var(--aqua); }
+.menu-button { display: none; }
+
+/* Hero: the words sit in the sky, and the padding below them keeps the sun clear. */
+.hero { position: relative; isolation: isolate; background: var(--sky); padding: clamp(36px, 5vw, 72px) 20px calc(35vw + 24px); text-align: center; }
+.scene, .scene img { position: absolute; inset: auto 0 0; width: 100%; z-index: -1; }
+.hero h1 { font-size: clamp(60px, 10vw, 124px); font-weight: 800; line-height: .92; margin: 0 0 26px; }
+.lead { font-size: 20px; line-height: 1.5; color: #fff; margin: 0 auto 26px; max-width: 640px; text-wrap: balance; }
+.hero .buttons { justify-content: center; }
+.small { font-size: 14px; color: var(--soft); margin: 16px 0 0; }
+.hero .small { color: #fff; }
+.hero .small a { color: #fff; }
+
+/* The launcher window floats on the water. */
+.launcher { position: relative; border: 0; padding-top: 0; margin-top: calc(-1 * clamp(40px, 11vw, 190px)); }
+.launcher img { width: 100%; max-width: 1000px; margin-inline: auto; border-radius: 14px; box-shadow: 0 30px 80px #0a0320cc; }
+
+.buttons { display: flex; gap: 14px; flex-wrap: wrap; }
+.button { display: inline-block; padding: 13px 28px; border: 2px solid transparent; border-radius: 10px; font: 700 23px/1.2 var(--display); text-decoration: none; }
+.button.primary { background: var(--sunset) border-box; color: var(--ink); }
+.button.primary:hover { filter: brightness(1.08); }
+.button.outline { border-color: var(--aqua); background: #130830cc; color: #fff; }
+.button.outline:hover { background: var(--aqua); color: var(--ink); }
+
+/* Sections */
+section { padding: clamp(52px, 7vw, 92px) 20px; }
+.sub { color: var(--soft); margin: 0 0 34px; max-width: 65ch; }
+.features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 36px 44px; }
+.features > div { border-top: 2px solid var(--pink); padding-top: 18px; }
+.features p { margin: 0; color: var(--soft); }
+.band { background: var(--panel); }
+.install { display: grid; grid-template-columns: 5fr 7fr; gap: 56px; }
+.install ul, .install ol { margin: 0; padding: 0; list-style: none; color: var(--soft); }
+.install h3 { margin-bottom: 14px; }
+.install ul li { padding: 11px 0; border-bottom: 1px solid var(--line); }
+.install ol { counter-reset: step; }
+.install ol li { counter-increment: step; position: relative; padding: 0 0 20px 58px; min-height: 60px; }
+.install ol li::before { content: counter(step); position: absolute; left: 0; top: -2px; width: 40px; font: 800 48px/1 var(--display); color: var(--pink); }
+.install b { color: #fff; }
+.shots { display: grid; grid-template-columns: 1.68fr .816fr; gap: 24px; }
+figure { margin: 0; }
+figure img { width: 100%; border-radius: 12px; }
+figcaption { color: var(--soft); font-size: 15px; margin-top: 12px; }
+figcaption b { color: var(--gold); }
+
+/* Settings tabs. Without the script, every table shows under its own heading. */
+.tabs { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 18px; }
+.tabs[hidden] { display: none; }
+.tabs button { background: transparent; color: var(--text); border: 2px solid var(--line); border-radius: 10px; padding: 9px 20px; min-height: 46px; font: 700 21px/1.2 var(--display); cursor: pointer; }
+.tabs button:hover { border-color: var(--aqua); }
+.tabs button[aria-selected="true"] { background: var(--sunset) border-box; color: var(--ink); border-color: transparent; }
+.panel + .panel { margin-top: 30px; }
+.tabbed .panel { margin-top: 0; }
+.tabbed .panel > h3 { display: none; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 14px 16px 14px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+thead th { color: var(--gold); font-weight: 600; font-size: 15px; }
+tbody th { white-space: nowrap; font-weight: 600; width: 24%; }
+td:nth-child(2) { width: 30%; }
+td + td { color: var(--soft); }
+.note { background: var(--raised); border-radius: 10px; padding: 14px 18px; margin: 20px 0 0; color: var(--soft); }
+
+details { border-bottom: 1px solid var(--line); }
+summary { cursor: pointer; font-weight: 600; font-size: 18px; padding: 16px 0; }
+summary::marker { color: var(--pink); }
+summary:hover { color: var(--aqua); }
+details p { color: var(--soft); margin: 0; padding: 0 0 20px 20px; max-width: 75ch; }
+
+.center { text-align: center; }
+.center .sub { margin-inline: auto; }
+.center .buttons { justify-content: center; }
+.coast { width: 100%; height: clamp(90px, 11.7vw, 220px); object-fit: cover; object-position: bottom; }
+.site-footer { padding: 34px 20px 48px; color: var(--soft); font-size: 14px; text-align: center; }
+.site-footer p { margin: 0 auto 10px; max-width: 800px; }
+
+.missing { position: relative; isolation: isolate; min-height: 100vh; background: var(--sky); padding: 70px 20px calc(35vw + 40px); text-align: center; }
+.missing h1 { font-size: clamp(52px, 9vw, 96px); font-weight: 800; margin: 0 0 10px; }
+.missing .sub { margin-inline: auto; }
+.missing .buttons { justify-content: center; }
+
+@media (max-width: 860px) {
+  .install { grid-template-columns: 1fr; gap: 40px; }
+  .features { grid-template-columns: 1fr 1fr; }
+  .js .menu-button { display: block; margin-left: auto; min-height: 44px; background: transparent; color: var(--text); border: 2px solid var(--line); border-radius: 10px; padding: 6px 16px; font: 700 19px/1.2 var(--display); cursor: pointer; }
+  .site-nav { flex-wrap: wrap; }
+  .js .site-nav { display: none; flex-basis: 100%; flex-direction: column; gap: 0; padding-top: 10px; }
+  .js .site-nav.open { display: flex; }
+  .js .site-nav a { padding: 11px 0; font-size: 17px; border-top: 1px solid var(--line); }
+}
+
+/* Phones get the tall scenery (same breakpoint as the <picture>). */
+@media (max-width: 600px) {
+  .hero, .missing { padding-bottom: calc(80vw + 16px); }
+  .lead { font-size: 18px; }
+  .hero .button { flex: 1 1 100%; }
+  .launcher { margin-top: -28vw; }
+  .launcher img { border-radius: 8px; }
+  .features, .shots { grid-template-columns: 1fr; gap: 28px; }
+  .shots figure:last-child img { max-width: 320px; }
+  thead { display: none; }
+  tr, tbody th, tbody td { display: block; width: auto; }
+  tr { padding: 14px 0; border-bottom: 1px solid var(--line); }
+  tbody th, tbody td, td:nth-child(2) { padding: 0; border: 0; white-space: normal; width: auto; }
+  tbody th { color: var(--gold); }
+  tbody td + td { font-size: 15px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
