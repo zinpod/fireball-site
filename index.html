@@ -31,7 +31,7 @@
       <a href="#settings">Settings guide</a>
       <a href="#faq">FAQ</a>
       <a href="https://discord.gg/KvUDjP8DKW">Discord</a>
-      <a href="https://github.com/zinpod/Fireball-2.0">GitHub</a>
+      <a class="star" href="https://github.com/zinpod/Fireball-2.0"><svg class="star-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.1 6.6 7.1.9-5.2 5 1.3 7.1L12 18.1l-6.3 3.5L7 14.5l-5.2-5 7.1-.9z"/></svg>Star us on GitHub</a>
     </nav>
   </div>
 </header>
@@ -51,7 +51,7 @@
   </div>
 
   <section class="launcher" aria-label="The launcher">
-    <img src="img/launcher.webp" alt="The Fireball 0.9.5 launcher, with Play and the graphics settings on one page" width="1600" height="965">
+    <img src="img/launcher.webp" alt="The Fireball launcher, with Play and the graphics settings on one page" width="1600" height="965">
   </section>
 
   <section aria-labelledby="features-title">
@@ -103,7 +103,7 @@
   <section id="screenshots" aria-labelledby="screenshots-title">
     <div class="wrap">
       <h2 id="screenshots-title">Screenshots</h2>
-      <p class="sub">Fireball 0.9.5's own menus. The numbers in them are examples, not measured results.</p>
+      <p class="sub">Fireball's own menus, pictured in 0.9.5. The numbers in them are examples, not measured results.</p>
       <div class="shots">
         <figure><img src="img/f10.webp" alt="The F10 settings menu, open on its Graphics tab" loading="lazy" width="1500" height="892"><figcaption><b>F10</b> changes graphics, controls and key bindings while you play.</figcaption></figure>
         <figure><img src="img/f9.webp" alt="The F9 performance card with frame rate, graphics card and processor load, and video memory" loading="lazy" width="576" height="706"><figcaption><b>F9</b> shows how your PC is coping.</figcaption></figure>
@@ -159,7 +159,7 @@
               <tr><th scope="row">Low-end mode</th><td>Auto, or On</td><td>In Settings, Display. Made for cards without RTX.</td></tr>
               <tr><th scope="row">Upscaler</th><td>FSR Performance</td><td>Renders at a lower resolution and scales up.</td></tr>
               <tr><th scope="row">Textures</th><td>Low</td><td>Uses the least video memory.</td></tr>
-              <tr><th scope="row">Frame generation</th><td>Off</td><td>It works best from 40 fps up, and it needs video memory.</td></tr>
+              <tr><th scope="row">Frame generation</th><td>Off</td><td>It works best from 40 fps up, and FSR's switches itself off when a slow card stays below 20 fps.</td></tr>
             </tbody>
           </table>
           <p class="note">These settings suit a GTX 1660-class card. If the game feels slower after a big graphics change, restart it.</p>
@@ -171,7 +171,8 @@
   <section id="faq" aria-labelledby="faq-title">
     <div class="wrap">
       <h2 id="faq-title">FAQ</h2>
-      <details open><summary>What are the known problems in 0.9.5?</summary><p>The game can crash while Fireball's own frame generation is on, and we haven't found the cause yet. It can also cause a black flicker. If either happens, turn frame generation <b>Off</b>, because <b>Auto</b> can pick Fireball's own too. Red flashes on walls have been seen on a GTX 1660 Super in Low-end mode.</p></details>
+      <details open><summary>What are the known problems in 0.9.6?</summary><p>Our automated tests passed, but nobody has played 0.9.6 yet. We still don't know what causes the crashes reported in 0.9.5, so they can still happen. If the game crashes, turn frame generation <b>Off</b> first. 0.9.6 also has changes that should help with the black flicker and with the red flashes on walls in Low-end mode, but we haven't confirmed either in the game.</p></details>
+      <details><summary>How does frame generation work in 0.9.6?</summary><p>You can use DLSS, FSR or XeSS, depending on your card. Fireball's own generator is gone, and if you had picked it, your setting now means FSR. FSR needs AMD's files: if they're missing, install FSR under <b>System</b> in the launcher. Start with frame generation off, and try 2× if you already get 40 fps or more.</p></details>
       <details><summary>Is Fireball free?</summary><p>Yes. It is free and open source under GPL-3.0. There is nothing to buy and no account.</p></details>
       <details><summary>Does Fireball include the game?</summary><p>No. Fireball includes no game files, game code, assets or saves. You need your own copy of the Xbox Series version of the game.</p></details>
       <details><summary>Is it finished?</summary><p>Not yet. Fireball is still being tested, so expect rough edges and please report what you see.</p></details>
@@ -186,10 +187,10 @@
   <section class="center" aria-labelledby="community-title">
     <div class="wrap">
       <h2 id="community-title">Join the community</h2>
-      <p class="sub">Get help with settings, report bugs and hear about new builds.</p>
+      <p class="sub">Get help with settings, report bugs and hear about new builds. If you like Fireball, a star on GitHub helps other players find it.</p>
       <div class="buttons">
         <a class="button primary" href="https://discord.gg/KvUDjP8DKW">Join the Discord</a>
-        <a class="button outline" href="https://github.com/zinpod/Fireball-2.0">Star on GitHub</a>
+        <a class="button outline" href="https://github.com/zinpod/Fireball-2.0"><svg class="star-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.1 6.6 7.1.9-5.2 5 1.3 7.1L12 18.1l-6.3 3.5L7 14.5l-5.2-5 7.1-.9z"/></svg>Star us on GitHub</a>
       </div>
     </div>
   </section>
