@@ -26,6 +26,7 @@
     <a class="brand" href="./"><img src="img/logo-small.svg" alt="" width="34" height="34">Fireball</a>
     <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
     <nav class="site-nav" id="site-nav" aria-label="Main">
+      <a href="#new">New in 2.0</a>
       <a href="#download">Download</a>
       <a href="#screenshots">Screenshots</a>
       <a href="#settings">Settings guide</a>
@@ -41,7 +42,7 @@
     <picture class="scene"><source media="(max-width: 600px)" srcset="img/scenery-tall.svg" width="900" height="1600"><img src="img/scenery-wide.svg" alt="" width="1920" height="1080"></picture>
     <div class="wrap">
       <h1>Play it on your PC.</h1>
-      <p class="lead">Fireball is a free, open-source Windows launcher and runtime for the Xbox Series version of the game, using your own copy. It has DLSS, FSR and XeSS, ray tracing, and a low-end mode for older cards.</p>
+      <p class="lead">Fireball 2.0 is here, our biggest update yet. Fireball is a free, open-source Windows launcher and runtime for the Xbox Series version of the game, using your own copy. It has DLSS, FSR and XeSS, ray tracing, and a low-end mode for older cards.</p>
       <div class="buttons">
         <a class="button primary" href="https://github.com/zinpod/Fireball-2.0/releases/latest/download/Fireball-Setup.exe">Download for Windows</a>
         <a class="button outline" href="https://discord.gg/KvUDjP8DKW">Join the Discord</a>
@@ -54,6 +55,22 @@
     <img src="img/launcher.webp" alt="The Fireball launcher, with Play and the graphics settings on one page" width="1600" height="965">
   </section>
 
+  <section id="new" aria-labelledby="new-title">
+    <div class="wrap">
+      <h2 id="new-title">New in 2.0</h2>
+      <p class="sub">Light, reflections, people and stability, all reworked. Nearly every change has its own switch in the launcher.</p>
+      <div class="features">
+        <div><h3>Light without RTX</h3><p>Paint, glass and chrome pick up the street, sky and buildings around you, even off screen. Rooms get light from the right side.</p></div>
+        <div><h3>Cleaner reflections</h3><p>Less grain on roads and floors, and cleaner edges in windows, wet roads and water, on every card.</p></div>
+        <div><h3>Better RTX</h3><p>With Ray Reconstruction on, car paint and wet surfaces look cleaner. Traced reflections show fewer stray specks.</p></div>
+        <div><h3>People show up complete</h3><p>Clothes, tattoos and skin details get ready first. Skin is smoother next to clothes, and hair is steadier.</p></div>
+        <div><h3>Crash guards</h3><p>40 known crash spots in the game itself are now caught, and there is more room for textures in long sessions.</p></div>
+        <div><h3>Low-end preset</h3><p>One click on Home sets up cards like the GTX 1660. The game also skips ray tracing work those cards never got anything from.</p></div>
+      </div>
+      <p class="small"><a href="https://github.com/zinpod/Fireball-2.0/releases/latest">Read the full release notes</a>.</p>
+    </div>
+  </section>
+
   <section aria-labelledby="features-title">
     <div class="wrap">
       <h2 id="features-title">What you get</h2>
@@ -61,7 +78,7 @@
       <div class="features">
         <div><h3>NVIDIA RTX</h3><p>DLSS upscaling, Ray Reconstruction, NVIDIA Reflex and hardware ray tracing on RTX 20 series and newer.</p></div>
         <div><h3>AMD Radeon</h3><p>FSR upscaling and hardware ray tracing on Radeon RX 6000 and newer. Support is still experimental.</p></div>
-        <div><h3>Low-end mode</h3><p>For GTX 16 series, RX 5000 and older cards. Turns ray tracing off and lowers detail distance when frames drop.</p></div>
+        <div><h3>Low-end mode</h3><p>For GTX 16 series, RX 5000 and older cards. Turns ray tracing off and uses Fireball's own lighting and reflections instead.</p></div>
         <div><h3>PC recommendations</h3><p>Checks your PC for common causes of crashes and low frame rates, and applies the recommended fixes together.</p></div>
         <div><h3>One-click updates</h3><p>The launcher tells you when a new build is out and installs it. You can go back to an older version too.</p></div>
         <div><h3>Open source</h3><p>GPL-3.0, with the source on GitHub. No game files, game code or assets are included.</p></div>
@@ -103,7 +120,8 @@
   <section id="screenshots" aria-labelledby="screenshots-title">
     <div class="wrap">
       <h2 id="screenshots-title">Screenshots</h2>
-      <p class="sub">Fireball's own menus in 0.9.7. The numbers in them are examples, not measured results.</p>
+      <p class="sub">Fireball's own menus. The numbers in them are examples, not measured results.</p>
+      <figure class="wide"><img src="img/new-in-2.webp" alt="The New in 2.0 page in the launcher's settings, with a switch for each change" loading="lazy" width="1600" height="965"><figcaption><b>New in 2.0</b> lists every change in plain words. If one looks wrong, switch it off.</figcaption></figure>
       <div class="shots">
         <figure><img src="img/f10.webp" alt="The F10 settings menu, open on its Graphics tab" loading="lazy" width="1500" height="892"><figcaption><b>F10</b> changes graphics, controls and key bindings while you play.</figcaption></figure>
         <figure><img src="img/f9.webp" alt="The F9 performance card with frame rate, graphics card and processor load, and video memory" loading="lazy" width="576" height="706"><figcaption><b>F9</b> shows how your PC is coping.</figcaption></figure>
@@ -156,10 +174,11 @@
           <table>
             <thead><tr><th scope="col">Setting</th><th scope="col">Use</th><th scope="col">Why</th></tr></thead>
             <tbody>
+              <tr><th scope="row">Low-end preset</th><td>On Home, one click</td><td>Sets the rest of this table for you, and more.</td></tr>
               <tr><th scope="row">Low-end mode</th><td>Auto, or On</td><td>In Settings, Display. Made for cards without RTX.</td></tr>
-              <tr><th scope="row">Upscaler</th><td>FSR Performance</td><td>Renders at a lower resolution and scales up.</td></tr>
-              <tr><th scope="row">Textures</th><td>Low</td><td>Uses the least video memory.</td></tr>
-              <tr><th scope="row">Frame generation</th><td>Off</td><td>It works best from 40 fps up, and FSR's switches itself off when a slow card stays below 20 fps.</td></tr>
+              <tr><th scope="row">Upscaler</th><td>Performance</td><td>Renders at a lower resolution and scales up.</td></tr>
+              <tr><th scope="row">Textures</th><td>1 level down</td><td>Uses less video memory.</td></tr>
+              <tr><th scope="row">Frame generation</th><td>Off</td><td>It works best from 40 fps up. If you try it, use FSR 2×.</td></tr>
             </tbody>
           </table>
           <p class="note">These settings suit a GTX 1660-class card. If the game feels slower after a big graphics change, restart it.</p>
@@ -171,14 +190,15 @@
   <section id="faq" aria-labelledby="faq-title">
     <div class="wrap">
       <h2 id="faq-title">FAQ</h2>
-      <details open><summary>What are the known problems in 0.9.7?</summary><p>0.9.7 is brand new and hasn't been play-tested yet. The game can still crash with frame generation on, and we don't know why yet. If it crashes, turn frame generation <b>Off</b> first. This version should also help with the black flicker and with walls flashing red in Low-end mode, but nobody has confirmed either in play yet.</p></details>
+      <details open><summary>What should I know about 2.0?</summary><p>It changes a lot, and nobody has played it yet. If something looks wrong, open <b>Settings</b>, then <b>New in 2.0</b>, switch off that one change and restart the game. The screen can still flicker black with frame generation on, and walls can flash red in Low-end mode. Both should be better since 0.9.7, but nobody has confirmed it yet.</p></details>
+      <details><summary>What does 2.0 do for my GTX card?</summary><p>Cars and shiny things now reflect what is around them, rooms get light from the right side, and the game skips ray tracing work your card can't use. It won't look the same as an RTX card. We haven't measured the frame rate: if yours drops, switch off <b>Less light through walls</b> first, then <b>Cars reflect their surroundings</b>.</p></details>
       <details><summary>How do I use frame generation?</summary><p>You can use DLSS, FSR or XeSS, depending on your card. Start with it off, and try 2× if you already get 40 fps or more. Restart the game once after you turn it on in <b>F10</b>. FSR needs AMD's files: if they're missing, install FSR under <b>System</b> in the launcher.</p></details>
       <details><summary>Is Fireball free?</summary><p>Yes. It is free and open source under GPL-3.0. There is nothing to buy and no account.</p></details>
       <details><summary>Does Fireball include the game?</summary><p>No. Fireball includes no game files, game code, assets or saves. You need your own copy of the Xbox Series version of the game.</p></details>
       <details><summary>Is it finished?</summary><p>Not yet. Fireball is still being tested, so expect rough edges and please report what you see.</p></details>
       <details><summary>Is it safe? Windows SmartScreen warned me.</summary><p>The code is public on GitHub, and every release lists SHA-256 checksums so you can check your download. Windows often warns about new, unsigned apps. If the checksum matches, choose "More info", then "Run anyway". Only download Fireball from its GitHub releases page.</p></details>
-      <details><summary>The first start is taking a long time.</summary><p>Fireball prepares shaders once after an install, and again after some updates. Keep your shader cache between updates so later starts are faster.</p></details>
-      <details><summary>Which cards does it work on?</summary><p>NVIDIA RTX 20 series and newer. AMD Radeon RX 6000 and newer is experimental, and so is Low-end mode for GTX 16 series, RX 5000 and older cards. It has been tested on an RTX 3060 12 GB, an RX 7600 8 GB and a GTX 1660 Super. Intel Arc is untested.</p></details>
+      <details><summary>The first start is taking a long time.</summary><p>Fireball prepares shaders once after an install, and again after some updates. 2.0 is one of them. Keep your shader cache between updates so later starts are faster.</p></details>
+      <details><summary>Which cards does it work on?</summary><p>NVIDIA RTX 20 series and newer. AMD Radeon RX 6000 and newer is experimental, and so is Low-end mode for GTX 16 series, RX 5000 and older cards. Earlier versions have been tested on an RTX 3060 12 GB, an RX 7600 8 GB and a GTX 1660 Super. Intel Arc is untested.</p></details>
       <details><summary>It crashed. How do I report it?</summary><p>Close the game, open <b>Help</b> in the launcher and click <b>Save report</b>. Post the zip on Discord or open a <a href="https://github.com/zinpod/Fireball-2.0/issues">GitHub issue</a>. Say what happened and how to make it happen again, and add your CPU, graphics card, video memory, RAM, and Windows and driver versions. Never attach game files or saves.</p></details>
       <details><summary>How do I update or go back to an older version?</summary><p>The launcher offers new builds and installs them in one click. To go back, open <b>Help</b>, then <b>About</b>, and choose <b>Other versions</b>.</p></details>
     </div>

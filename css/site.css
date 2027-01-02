@@ -83,6 +83,8 @@ section { padding: clamp(52px, 7vw, 92px) 20px; }
 .install ol li { counter-increment: step; position: relative; padding: 0 0 20px 58px; min-height: 60px; }
 .install ol li::before { content: counter(step); position: absolute; left: 0; top: -2px; width: 40px; font: 800 48px/1 var(--display); color: var(--pink); }
 .install b { color: #fff; }
+.wide { margin: 0 0 32px; }
+.wide img { width: 100%; max-width: 1000px; display: block; margin-inline: auto; }
 .shots { display: grid; grid-template-columns: 1.68fr .816fr; gap: 24px; }
 figure { margin: 0; }
 figure img { width: 100%; border-radius: 12px; }
